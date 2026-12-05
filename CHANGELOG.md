@@ -1,3 +1,17 @@
+Install record follows the running build
+
+`kingmod-install.json` is now refreshed by the client at startup, so it always
+names the version that is actually running and the database the client actually
+reads.
+
+- Fixes Setup refusing a reinstall as a "downgrade" whenever the client had been
+  replaced without Setup rewriting the record.
+- Fixes the record's `channel` field keeping a stale repository name after the
+  move to prazzly/RL-daterbase.
+- Your update preference is preserved; only `version` and `channel` are corrected.
+
+Everything else behaves exactly as in 2026.12.05.0001.
+
 Database moves to prazzly/RL-daterbase
 
 KingMod now reads its items, titles, paints, rarities, game compatibility,
