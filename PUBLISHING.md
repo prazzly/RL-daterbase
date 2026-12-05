@@ -158,7 +158,7 @@ password. Windows Credential Manager stores it for later pushes.
 
 ## Why checksums are generated, never typed
 
-Upstream `KingMod2008/rlDB` shipped an index where 255 of 257 plugin hashes did not match the bytes
+The upstream database shipped an index where 255 of 257 plugin hashes did not match the bytes
 in the repository — clients that validate a download would reject almost every extension. Every
 hash here is computed from the file on disk at publish time, and `verify-database.mjs` re-checks it
 before a push, so the same drift cannot happen.
