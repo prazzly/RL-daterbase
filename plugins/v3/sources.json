@@ -1,0 +1,191 @@
+{
+  "BallSpeed": {
+    "plugin_id": "346e790b3d503fbb57e00c276d47abd6",
+    "name": "Ball Speed",
+    "author": "rlsdk",
+    "version_number": "1.0.2+km.20261020.4",
+    "short_description": "Live ball speed, peak speed and unit selection.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "Controller Overlay": {
+    "plugin_id": "f96e64ff7b7c47e7a784e8ae52ac280b",
+    "name": "Controller Overlay",
+    "author": "rlsdk",
+    "version_number": "1.0.1+km.20261020.4",
+    "short_description": "On-screen controller inputs with configurable layout.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "Custom Crossbar Sounds": {
+    "plugin_id": "4432b4346e2487f185a06557bc606471",
+    "name": "Crossbar Sounds",
+    "author": "rlsdk",
+    "version_number": "1.0.4+km.20261020.4",
+    "short_description": "Play a chosen sound when a crossbar hit is observed.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "Event Viewer": {
+    "plugin_id": "8423c4a8bef14de6d9910225be9db371",
+    "name": "Event Viewer",
+    "author": "rlsdk",
+    "version_number": "1.0.1+km.20261020.4",
+    "short_description": "Inspect recent match events and counts.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "FPSBooster": {
+    "plugin_id": "e36c48803083c9e5558416a220b5105c",
+    "name": "FPS Booster",
+    "author": "rlsdk",
+    "version_number": "3.1.2+km.20261020.4",
+    "short_description": "Game graphics presets and reversible configuration backups.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "HeatseekerUtils": {
+    "plugin_id": "b65d19b768b15fb6880c5ef9fe3fd4a3",
+    "name": "Heatseeker Utils",
+    "author": "rlsdk",
+    "version_number": "1.0.4+km.20261020.4",
+    "short_description": "Match tools and settings for Heatseeker.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "Hebs HUD": {
+    "plugin_id": "d52b1855d4be0912323c195f23bb3af1",
+    "name": "KingMod HUD",
+    "author": "rlsdk",
+    "version_number": "1.0.3+km.20261020.4",
+    "short_description": "A configurable match HUD for your overlay.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "PfpOverlayV2": {
+    "plugin_id": "701e6709abfb0a929266b03214da3094",
+    "name": "PfpOverlayV2",
+    "author": "rlsdk",
+    "version_number": "3.0.2+km.20261020.4",
+    "short_description": "Player avatars with configurable display options.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "PlatformDisplay": {
+    "plugin_id": "1cb690914da0b22c7d70ca32a1aebde0",
+    "name": "Platform Display",
+    "author": "rlsdk",
+    "version_number": "1.0.3+km.20261020.4",
+    "short_description": "Show the platforms of players in your match.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "Post Match Analysis": {
+    "plugin_id": "f050b73ac5c3c6fcd23c2f196a4a18aa",
+    "name": "Post Match Analysis",
+    "author": "rlsdk",
+    "version_number": "1.0.1+km.20261020.4",
+    "short_description": "Records the last ten matches and presents a timeline and performance ratios at the menu.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "QuickChat": {
+    "plugin_id": "ef8923b69088ed7e078f3ce65dce6714",
+    "name": "QuickChat",
+    "author": "rlsdk",
+    "version_number": "1.3.1+km.20261020.4",
+    "short_description": "Custom quick-chat controls and bindings.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "RankViewer": {
+    "plugin_id": "353d0841b08a3e25d1a1300f6aa7c26e",
+    "name": "RankViewer",
+    "author": "rlsdk",
+    "version_number": "1.1.1+km.20261020.4",
+    "short_description": "Post-match rank and MMR with playlist thresholds.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "Save Inspector": {
+    "plugin_id": "6cd37ef9180055b456597dd18d5feb45",
+    "name": "Save Inspector",
+    "author": "rlsdk",
+    "version_number": "1.0.1+km.20261020.4",
+    "short_description": "Inspect local game save information.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "Seekr": {
+    "plugin_id": "f735028efecd7ee116766a748c81f28f",
+    "name": "Seekr",
+    "author": "rlsdk",
+    "version_number": "1.0.70+km.20261020.4",
+    "short_description": "Seekr match overlay and controls.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "Team Boost": {
+    "plugin_id": "fcf92c16ded25ea4ec7b1954c0db4308",
+    "name": "Team Boost",
+    "author": "rlsdk",
+    "version_number": "1.0.1+km.20261020.4",
+    "short_description": "Teammate boost bars using available match telemetry.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "WindowWidget_Final": {
+    "plugin_id": "45f1bfe9f13595264b950e9ea99dd489",
+    "name": "Window Widget",
+    "author": "rlsdk",
+    "version_number": "1.0.1+km.20261020.4",
+    "short_description": "Display a selected desktop window in your game overlay.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "grinder": {
+    "plugin_id": "0731f899d71bf60f64e932fbbd1c300d",
+    "name": "Grinder",
+    "author": "rlsdk",
+    "version_number": "1.0.2+km.20261020.4",
+    "short_description": "Keep track of your session and match progress.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "ingame_rank": {
+    "plugin_id": "0a4a31d91686afc7a5fc1a564f5abc60",
+    "name": "InGameRank",
+    "author": "rlsdk",
+    "version_number": "4.0.2+km.20261020.4",
+    "short_description": "Scoreboard ranks and MMR with playlist selection.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "keyboard_mouse": {
+    "plugin_id": "kingmod-keyboard-mouse",
+    "name": "Keyboard & Mouse",
+    "author": "rlsdk",
+    "version_number": "1.1.0+km.20261024.6",
+    "short_description": "Classic keyboard and mouse overlay with animated presses, themes, size and position controls.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "media_overlay": {
+    "plugin_id": "357632a048c136a5895303737e49fa2d",
+    "name": "Media Overlay",
+    "author": "rlsdk",
+    "version_number": "1.0.3+km.20261020.4",
+    "short_description": "Now-playing media controls and artwork.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  },
+  "spotify_overlay": {
+    "plugin_id": "spotify_overlay",
+    "name": "Spotify Overlay",
+    "author": "rlsdk",
+    "version_number": "1.0.3+km.20261020.4",
+    "short_description": "Spotify now-playing information and controls.",
+    "runtime": "aes256gcm-lua54",
+    "minimum_app_version": "2026.10.20.0004"
+  }
+}
