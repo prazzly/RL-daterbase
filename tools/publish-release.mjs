@@ -95,12 +95,17 @@ await writeJson(`releases/KingMod-${version}.json`, manifest);
 await writeJson('releases/latest.json', manifest);
 log('release', `wrote releases/KingMod-${version}.json and releases/latest.json`);
 
-// Only the current client stays in releases/.
+// Only the current client stays in releases/. A versioned client zip or a
+// versioned setup exe is a release and gets pruned; anything else in the
+// folder (the database updater, changelog notes) is a standing artifact and
+// stays put, otherwise a publish silently deletes a download people link to.
 const keep = new Set([zipName, setupName].filter(Boolean));
+const versionedClient = /^KingMod-\d{4}\.\d{2}\.\d{2}\.\d{4}\.zip$/i;
+const versionedSetup = /^KingMod-Setup-\d{4}\.\d{2}\.\d{2}\.\d{4}\.exe$/i;
 let pruned = 0;
 for (const entry of await readdir(repoPath('releases'))) {
     if (keep.has(entry)) continue;
-    if (!entry.endsWith('.zip') && !/^KingMod-Setup-.*\.exe$/i.test(entry)) continue;
+    if (!versionedClient.test(entry) && !versionedSetup.test(entry)) continue;
     await rm(repoPath('releases', entry), { force: true });
     log('release', `pruned releases/${entry}`);
     pruned += 1;

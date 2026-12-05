@@ -1,0 +1,11 @@
+{
+  "version": "2026.12.05.0001",
+  "notes": "Database moves to prazzly/RL-daterbase\n\nKingMod now reads its items, titles, paints, rarities, game compatibility,\nUI themes, extensions and client updates from prazzly/RL-daterbase.\n\n- Items, titles, paints, rarities and the game compatibility list are fetched\n  from the new database.\n- The UI theme catalog and every theme download resolve to the new database,\n  so theme previews and installs keep working.\n- The client update channel points at the new database, so this release and\n  every later one are picked up from there.\n- Setup and the Discord release feed use the same source, so the release you\n  download and the notes posted in Discord always match.\n- Bundled fallback theme catalog rebuilt against the new database, so themes\n  still resolve when the remote catalog cannot be reached.\n\nEverything else behaves exactly as in the previous release. Restart KingMod\nand Rocket League after updating, and open KingMod first so setup can finish.",
+  "url": "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-2026.12.05.0001.zip",
+  "sha256": "560d75462b0c70cb44855bc52cd20f3aee92e475cf0af5e6a689ae2748677a4c",
+  "bytes": 64464195,
+  "setup_url": "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-Setup-2026.12.05.0001.exe",
+  "setup_sha256": "156cfaa34a000ae950034bc1d6eb1787715ccc2c68b1948fcbd20eda80131f2d",
+  "setup_bytes": 169472,
+  "exe_sha256": "5d130fc46ff10e22b2062df9cb9c12d1f20b6179c933b3461710f4091626ce17"
+}

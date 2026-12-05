@@ -1,11 +1,11 @@
 {
-  "notes": "Setup no longer stops at the first problem\n\nThis update makes setup finish what it can, and tells you exactly what it skipped.\n\n- Every preparation step now runs on its own. If one feature cannot be prepared, Setup details names that feature and setup continues with the rest instead of stopping at 20%.\n- Packages written by an older KingMod build are now recognised, restored to their verified original and rebuilt for this version automatically, so a leftover file from a previous release no longer blocks setup.\n- Optional movies that are already original or unsupported are reported as preserved, never as installed.\n- Credit spawner: add any amount to your local balance from the Credits tab and see it immediately.\n- Spawned credits are real spendable currency, not a display number. Item Shop purchases and Rocket Pass premium and tier purchases are paid from that balance and complete normally.\n- Items bought with spawned credits are recorded as owned, so the shop shows them as owned instead of purchasable again and they stay owned after a reconnect.\n- Rocket Pass purchases are stored as bought tiers and a bought premium flag, so resetting the editor does not remove what you paid for.\n- Restored crate and drop spawning, and restored opening them.\n\nCredits, shop purchases and Rocket Pass ownership are answered locally by KingMod, so they are visible in your own client and stay consistent across restarts. They are not added to the live PsyNet account.\n\nRestart KingMod and Rocket League after updating, and open KingMod first so setup can finish.",
-  "version": "2026.11.30.0002",
-  "url": "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-2026.11.30.0002.zip",
-  "sha256": "15a124516946fb2572ea12ed630877a4169dc75685979c9e258108d6e9c81a1b",
-  "bytes": 64343954,
-  "exe_sha256": "67e8b546a36680afff7f4d0afc70b4ab2cbcc9b43cf576341cb07e6206c3b3a1",
-  "setup_url": "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-Setup-2026.11.30.0002.exe",
+  "version": "2026.12.05.0001",
+  "notes": "Database moves to prazzly/RL-daterbase\n\nKingMod now reads its items, titles, paints, rarities, game compatibility,\nUI themes, extensions and client updates from prazzly/RL-daterbase.\n\n- Items, titles, paints, rarities and the game compatibility list are fetched\n  from the new database.\n- The UI theme catalog and every theme download resolve to the new database,\n  so theme previews and installs keep working.\n- The client update channel points at the new database, so this release and\n  every later one are picked up from there.\n- Setup and the Discord release feed use the same source, so the release you\n  download and the notes posted in Discord always match.\n- Bundled fallback theme catalog rebuilt against the new database, so themes\n  still resolve when the remote catalog cannot be reached.\n\nEverything else behaves exactly as in the previous release. Restart KingMod\nand Rocket League after updating, and open KingMod first so setup can finish.",
+  "url": "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-2026.12.05.0001.zip",
+  "sha256": "560d75462b0c70cb44855bc52cd20f3aee92e475cf0af5e6a689ae2748677a4c",
+  "bytes": 64464195,
+  "setup_url": "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-Setup-2026.12.05.0001.exe",
   "setup_sha256": "156cfaa34a000ae950034bc1d6eb1787715ccc2c68b1948fcbd20eda80131f2d",
-  "setup_bytes": 169472
+  "setup_bytes": 169472,
+  "exe_sha256": "5d130fc46ff10e22b2062df9cb9c12d1f20b6179c933b3461710f4091626ce17"
 }
