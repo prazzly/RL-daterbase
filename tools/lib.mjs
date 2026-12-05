@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 export const TOOLS_DIR = dirname(fileURLToPath(import.meta.url));
 export const REPO_ROOT = dirname(TOOLS_DIR);
 
-export const REPO_SLUG = 'edparkey-commits/RL-daterbase';
+export const REPO_SLUG = 'prazzly/RL-daterbase';
 export const REPO_BRANCH = 'main';
 export const RAW_BASE = `https://raw.githubusercontent.com/${REPO_SLUG}/${REPO_BRANCH}`;
 export const REPO_URL = `https://github.com/${REPO_SLUG}`;

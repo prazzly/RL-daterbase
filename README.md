@@ -1,15 +1,15 @@
 # RL-daterbase
 
-Public database for [KingMod](https://github.com/edparkey-commits/RL-daterbase): item and title
+Public database for [KingMod](https://github.com/prazzly/RL-daterbase): item and title
 metadata, paint and rarity lists, previews, UI texture packs, Lua extensions and client releases.
 
 Latest client: **2026.11.30.0002**. Previous release notes are in the [changelog](CHANGELOG.md).
 
-Download [KingMod Setup](https://raw.githubusercontent.com/edparkey-commits/RL-daterbase/main/releases/KingMod-Setup-2026.11.30.0002.exe)
+Download [KingMod Setup](https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-Setup-2026.11.30.0002.exe)
 to install the current client. Setup has separate Reinstall and Update actions. Update is only
 offered for a newer release; new update notices appear inside KingMod.
 
-[KingMod Catalog Images](https://raw.githubusercontent.com/edparkey-commits/RL-daterbase/main/KingMod-Catalog-Images.exe)
+[KingMod Catalog Images](https://raw.githubusercontent.com/prazzly/RL-daterbase/main/KingMod-Catalog-Images.exe)
 exports item previews from your local game installation.
 
 ## What is in here

@@ -141,7 +141,7 @@ Publish.bat "Release 2026.12.05.0001"
 ```
 
 That stages everything, commits with your message, and pushes to
-`edparkey-commits/RL-daterbase` on `main`. Without a message it uses a timestamp.
+`prazzly/RL-daterbase` on `main`. Without a message it uses a timestamp.
 
 First-time setup on a new machine:
 

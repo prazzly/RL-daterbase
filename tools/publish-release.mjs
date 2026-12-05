@@ -24,7 +24,7 @@ import {
     readText, repoPath, sha256File, writeJson, writeText,
 } from './lib.mjs';
 
-const RAW_BASE = 'https://raw.githubusercontent.com/edparkey-commits/RL-daterbase/main';
+const RAW_BASE = 'https://raw.githubusercontent.com/prazzly/RL-daterbase/main';
 
 const args = parseArgs(process.argv.slice(2));
 const version = assertVersion(args.version || '');

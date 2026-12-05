@@ -1,6 +1,6 @@
 @echo off
 setlocal EnableDelayedExpansion
-rem Publish.bat - stage everything, commit, and push to edparkey-commits/RL-daterbase.
+rem Publish.bat - stage everything, commit, and push to prazzly/RL-daterbase.
 rem
 rem Usage:
 rem   Publish.bat                       (commit message = timestamp)
@@ -45,9 +45,9 @@ if /i "!MSG!"=="--no-verify" set "MSG="
 if "!MSG!"=="" set "MSG=Database update !DATE! !TIME!"
 
 rem --- always publish to the fork, never back to upstream ---
-"%GIT%" remote set-url origin "https://github.com/edparkey-commits/RL-daterbase.git" >nul 2>&1
+"%GIT%" remote set-url origin "https://github.com/prazzly/RL-daterbase.git" >nul 2>&1
 if errorlevel 1 (
-    "%GIT%" remote add origin "https://github.com/edparkey-commits/RL-daterbase.git"
+    "%GIT%" remote add origin "https://github.com/prazzly/RL-daterbase.git"
 )
 
 echo [1/4] staging changes
@@ -80,7 +80,7 @@ echo [3/4] committing
 if errorlevel 1 exit /b 1
 
 :push
-echo [4/4] pushing to edparkey-commits/RL-daterbase
+echo [4/4] pushing to prazzly/RL-daterbase
 "%GIT%" push -u origin main
 if errorlevel 1 (
     echo.
@@ -90,6 +90,6 @@ if errorlevel 1 (
 )
 
 echo.
-echo [ok] pushed. https://github.com/edparkey-commits/RL-daterbase
+echo [ok] pushed. https://github.com/prazzly/RL-daterbase
 for /f %%H in ('"%GIT%" rev-parse --short HEAD') do echo      HEAD %%H
 exit /b 0
