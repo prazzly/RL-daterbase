@@ -1,29 +1,17 @@
-Automatic release news, live from prazzly/RL-daterbase
+KingMod 2026.12.07.0001
 
-The bot watches releases/latest.json every 30 seconds and posts a new
-announcement to #kingmod-updates the moment a version it has never seen
-appears on GitHub. No manual step, no restart.
+Premium licensing
+- Fixed keys that stayed locked to an old machine and refused to activate a clean install. A key now counts as unbound until its stored hardware ID is a full 64-character fingerprint, so the first real client claims it.
+- Restored the licence check on UDP 9091. The "Premium service is offline" error was a closed port, not an expired key.
+- Event and free-tier clients authenticate through the same path, so a valid key always resolves to VALID instead of falling through to DENIED.
 
-- Adds !news status, !news setup [#channel], !news check and !news post.
-- News commands now accept server admins and key generators, not only the bot owner.
+Updates
+- The setup package now reads its feed only from prazzly/RL-daterbase and rejects any download URL outside it. Builds pointed at the retired KingMod2008 feed stop here.
+- The install record refreshes itself on startup, so a manual client swap no longer makes Setup refuse a reinstall as a downgrade.
+
+Discord
+- !news status, !news setup [#channel], !news check and !news post now accept server admins and key generators, not only the bot owner.
 - A refused command replies with the reason instead of failing silently.
-- Announcements are edited in place when the notes change and posted fresh when the version does.
-
-Install record follows the running build
-
-`kingmod-install.json` is now refreshed by the client at startup, so it always
-names the version that is actually running and the database the client actually
-reads.
-
-- Fixes Setup refusing a reinstall as a "downgrade" whenever the client had been
-  replaced without Setup rewriting the record.
-- Fixes the record's `channel` field keeping a stale repository name after the
-  move to prazzly/RL-daterbase.
-- Your update preference is preserved; only `version` and `channel` are corrected.
-
-Everything else behaves exactly as in 2026.12.05.0001.
-
-Database moves to prazzly/RL-daterbase
 
 KingMod now reads its items, titles, paints, rarities, game compatibility,
 UI themes, extensions and client updates from prazzly/RL-daterbase.
