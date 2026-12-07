@@ -1,3 +1,25 @@
+## 2026.12.07.0002
+Update loop
+- Fixed "Update & Restart" reopening the same prompt. The installed client
+  carried an older version number inside the executable than the release it
+  shipped as, so it kept believing an update was still waiting and offered it
+  again after every restart.
+- The packaged build now reports the same version as the feed it downloads, so
+  once the update installs the prompt retires instead of returning.
+- Setup terminates only the client that lives inside the installation folder,
+  re-scans for a copy that relaunches, then commits the update. A second
+  KingMod installation elsewhere on the machine is never touched.
+
+Premium licensing
+- Licence checks answer on UDP 9091 again. The "Premium service is offline"
+  error was a closed port, not an expired key.
+- A key counts as unbound until its stored hardware ID is a full 64-character
+  fingerprint, so a clean install claims it instead of being refused.
+
+Updates
+- The setup package reads its feed only from prazzly/RL-daterbase and rejects
+  any download URL outside it.
+
 KingMod 2026.12.07.0002
 
 Update loop
