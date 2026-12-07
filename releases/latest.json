@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.05.0002",
-  "notes": "Install record follows the running build\n\n`kingmod-install.json` is now refreshed by the client at startup, so it always\nnames the version that is actually running and the database the client actually\nreads.\n\n- Fixes Setup refusing a reinstall as a \"downgrade\" whenever the client had been\n  replaced without Setup rewriting the record.\n- Fixes the record's `channel` field keeping a stale repository name after the\n  move to prazzly/RL-daterbase.\n- Your update preference is preserved; only `version` and `channel` are corrected.\n\nEverything else behaves exactly as in 2026.12.05.0001.",
-  "url": "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-2026.12.05.0002.zip",
-  "sha256": "608272efd9107509c61fc81f8b5381a7affec2163e22ab4768ea935da2be7fdd",
-  "bytes": 64472410,
-  "setup_url": "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-Setup-2026.12.05.0002.exe",
-  "setup_sha256": "156cfaa34a000ae950034bc1d6eb1787715ccc2c68b1948fcbd20eda80131f2d",
-  "setup_bytes": 169472,
-  "exe_sha256": "e867c44ddc57828a093ef8b1ecb7a4ea7f3d3cce593fbb84030fc7166e0dfc16"
+    "version":  "2026.12.07.0001",
+    "notes":  "Automatic release news, live from prazzly/RL-daterbase\n\nThe bot watches releases/latest.json every 30 seconds and posts a new\nannouncement to #kingmod-updates the moment a version it has never seen\nappears on GitHub. No manual step, no restart.\n\n- Adds !news status, !news setup [#channel], !news check and !news post.\n- News commands now accept server admins and key generators, not only the bot owner.\n- A refused command replies with the reason instead of failing silently.\n- Announcements are edited in place when the notes change and posted fresh when the version does.",
+    "url":  "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-2026.12.07.0001.zip",
+    "sha256":  "608272efd9107509c61fc81f8b5381a7affec2163e22ab4768ea935da2be7fdd",
+    "bytes":  64472410,
+    "setup_url":  "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-Setup-2026.12.07.0001.exe",
+    "setup_sha256":  "156cfaa34a000ae950034bc1d6eb1787715ccc2c68b1948fcbd20eda80131f2d",
+    "setup_bytes":  169472,
+    "exe_sha256":  "e867c44ddc57828a093ef8b1ecb7a4ea7f3d3cce593fbb84030fc7166e0dfc16"
 }

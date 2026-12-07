@@ -1,3 +1,14 @@
+Automatic release news, live from prazzly/RL-daterbase
+
+The bot watches releases/latest.json every 30 seconds and posts a new
+announcement to #kingmod-updates the moment a version it has never seen
+appears on GitHub. No manual step, no restart.
+
+- Adds !news status, !news setup [#channel], !news check and !news post.
+- News commands now accept server admins and key generators, not only the bot owner.
+- A refused command replies with the reason instead of failing silently.
+- Announcements are edited in place when the notes change and posted fresh when the version does.
+
 Install record follows the running build
 
 `kingmod-install.json` is now refreshed by the client at startup, so it always
