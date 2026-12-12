@@ -1,11 +1,12 @@
 {
-    "version":  "2026.12.07.0002",
-    "notes":  "KingMod 2026.12.07.0002\n\nUpdate loop\n- Fixed \"Update \u0026 Restart\" reopening the same prompt. The installed client\n  carried an older version number inside the executable than the release it\n  shipped as, so it kept believing an update was still waiting and offered it\n  again after every restart.\n- The packaged build now reports the same version as the feed it downloads, so\n  once the update installs the prompt retires instead of returning.\n- Setup terminates only the client that lives inside the installation folder,\n  re-scans for a copy that relaunches, then commits the update. A second\n  KingMod installation elsewhere on the machine is never touched.\n\nPremium licensing\n- Licence checks answer on UDP 9091 again. The \"Premium service is offline\"\n  error was a closed port, not an expired key.\n- A key counts as unbound until its stored hardware ID is a full 64-character\n  fingerprint, so a clean install claims it instead of being refused.\n\nUpdates\n- The setup package reads its feed only from prazzly/RL-daterbase and rejects\n  any download URL outside it.",
-    "url":  "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-2026.12.07.0002.zip",
-    "sha256":  "ff5dceb8967599cf67509ab06b7595258c4f7f36849a7c8b8526d2d733922f6c",
-    "bytes":  64472401,
-    "setup_url":  "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-Setup-2026.12.07.0002.exe",
-    "setup_bytes":  170496,
-    "exe_sha256":  "4a94fbceb7421171ce7e608ba627be486fcb0bd2fb40e80b3eadef59a87e1510",
-    "setup_sha256":  "23ae3ea328a85eba29ba690c67549f07b4f2a4bc69fc4c464acdf87715ca3976"
+    "version":  "2026.12.12.0002",
+    "notes":  "KingMod updates itself now\n\nThis build moves every installed copy onto one release channel and keeps it there.\n\n- KingMod checks the official channel at launch and every 30 minutes. It downloads the new build in the background and installs it as soon as Rocket League is closed, then reopens on the new version by itself.\n- This update is required. There is no \"Not now\" on the update card, and an installed client does not keep running an older build once the new one has been downloaded and verified.\n- Automatic install no longer depends on the update preference. A portable copy that was never installed still asks once, then follows the same rule.\n- Updates, catalogue files, UI themes and the game-compatibility list are read from prazzly/RL-daterbase and nothing else. Setup refuses any download whose address points somewhere other than that channel.\n- Your settings, presets, licence key and spawned items survive the update. Only the client executable is replaced.\n- A failed or interrupted download clears itself and retries on the next check instead of leaving KingMod stuck on an update that never finishes.\n\nIf you are still on 2026.12.07 or earlier, that build cannot be forced from the server side. It shows the update card once — press Update \u0026 Restart. Every release after this one installs without asking.\n\nRestart KingMod after updating and open it before Rocket League so setup can finish.",
+    "required":  true,
+    "url":  "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-2026.12.12.0002.zip",
+    "sha256":  "cab9b2d5599ffcbd770589abb5a0caabaadc86349dbe9399574d767eabdfa671",
+    "bytes":  47110843,
+    "exe_sha256":  "098e14fa968d56a7bce88d0ee66d0bd67cf70122cce9202dfe93e7591b153eb4",
+    "setup_url":  "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-Setup-2026.12.12.0002.exe",
+    "setup_sha256":  "607df01b8527eaf944f6c9de5b94cdb4d436509d1538644934995d58f984add6",
+    "setup_bytes":  178176
 }
