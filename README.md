@@ -3,7 +3,7 @@
 Public database for [KingMod](https://github.com/prazzly/RL-daterbase): item and title
 metadata, paint and rarity lists, previews, UI texture packs, Lua extensions and client releases.
 
-Latest client: **2026.12.12.0002**. Previous release notes are in the [changelog](CHANGELOG.md).
+Latest client: **2026.12.13.0001**. Previous release notes are in the [changelog](CHANGELOG.md).
 
 Download [KingMod Setup](https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-Setup-2026.12.05.0002.exe)
 to install the current client. Setup has separate Reinstall and Update actions. Update is only
