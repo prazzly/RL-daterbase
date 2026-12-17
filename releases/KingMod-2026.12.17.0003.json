@@ -1,0 +1,12 @@
+{
+    "version":  "2026.12.17.0003",
+    "notes":  "Fixed missing Garage button on the main menu\n\nThis build restores the Garage entry on the Rocket League main menu when KingMod is active.\n\nCause: the stock RootMenu only creates the Garage button when the game\u0027s Features data reports Garage as available, and that flag evaluates false with the current setup. The KingMod menu patch previously left the stock gate in place, so the button was never created.\n\nFix: the patched RootMenu now creates the Garage button unconditionally alongside the KingMod button, matching the stock layout and restoring the normal Garage entry. The menu patch revision was bumped to v17 so existing installations rebuild the menu automatically.\n\n- No reinstall needed. Update to this build, close Rocket League, and let KingMod finish setup.\n\nThis update is required. Installed clients download it in the background, install after Rocket League is closed, and reopen on 2026.12.17.0003 by themselves.",
+    "required":  true,
+    "url":  "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-2026.12.17.0003.zip",
+    "sha256":  "b4f9b0e00a1bb65d54540e143cbfb501e78f7a22d75acc1b7f89a9cb2ea0463b",
+    "bytes":  44720699,
+    "exe_sha256":  "f8c148ae736be16743451caf6ecd42628a673ae2d92954afddb8af390b7af558",
+    "setup_url":  "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-Setup-2026.12.17.0003.exe",
+    "setup_sha256":  "ec3211e5ddfe18477872d0e90e2f605141686baa270579ed593a5a9d4979122b",
+    "setup_bytes":  433664
+}
