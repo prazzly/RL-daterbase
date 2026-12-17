@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "game_build": "Rocket League 261013.63066.530866",
+  "game_build": "Rocket League 261208.8323.537086",
   "fingerprints": {
     "alpha_color.clean_content": {
       "sha256": "b12600642f67121bc925dd5471f8d10e65feca39877063e45c903f2782134e2b",
@@ -8,7 +8,7 @@
       "legacy": false
     },
     "retired_image.clean_content": {
-      "sha256": "edd51b4e9740afab636d3af11bc99efce45606737b50031f038bb6295d57e95e",
+      "sha256": "cb5df47368d41c7addb13da5286ac3a616675aba8c032347296370c365cffbd1",
       "description": "Original GFxShell decoded names, imports, export metadata and all payloads",
       "legacy": false
     },
@@ -150,7 +150,7 @@
       "legacy": true
     },
     "percon_loopback_script.STOCK_REMAINDER_ID": {
-      "sha256": "aaf443794d5f15c907a902fbf05e8c3188a7d413816947f098a59e9a5afeb068",
+      "sha256": "fdd65e46f873dce4b7fbc52840c41d1e23d2360bf7cdb49dff16ae0c8c7c0dd4",
       "description": "percon loopback script.STOCK REMAINDER ID",
       "function": "PsyNetConnection_X.CreatePerConMessenger",
       "legacy": false
@@ -162,7 +162,7 @@
       "legacy": false
     },
     "percon_loopback_script.STOCK_BLOB_HASH": {
-      "sha256": "31a4d8161f83f3ad8e9f750996b5c43865aa1c67c1e7018cc7dff03c9fba238a",
+      "sha256": "26bb7fcb07c9015390277c05c8170e02c5508bc2609555e8d3dff6ebee7940b9",
       "description": "percon loopback script.STOCK BLOB HASH",
       "function": "PsyNetConnection_X.CreatePerConMessenger",
       "legacy": false
@@ -174,7 +174,7 @@
       "legacy": false
     },
     "percon_loopback_script.STOCK_FILE_HASH": {
-      "sha256": "860325bd64cbbfd9094c21518f19ff20058a6d06544cb58f9b91353d0f88094d",
+      "sha256": "ce6ae0c552a0bd481c4ce53b85879be5e6198c6a38e1048d84e231e3ef83dac8",
       "description": "percon loopback script.STOCK FILE HASH",
       "function": "PsyNetConnection_X.CreatePerConMessenger",
       "legacy": false
@@ -306,7 +306,7 @@
       "legacy": true
     },
     "retired_image.clean_package": {
-      "sha256": "5a636b32161918571b4a46111b995ad3d50fcd6a41c4c8ace89d97f307c1bdf1",
+      "sha256": "5918e62740d77e9c00907aa8c33c4e545c73c4926a9aec5db50621f93539f40c",
       "description": "Verified UI package with the original avatar renderer; permits recovery of obsolete avatar records without overwriting a clean package",
       "function": null,
       "legacy": false

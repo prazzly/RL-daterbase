@@ -1,12 +1,12 @@
 {
-    "version":  "2026.12.13.0001",
-    "notes":  "Icons fixed on every tab\n\nThis build restores the real page icons that the previous release replaced with a placeholder star.\n\n- Sidebar: Car styles, Inventory, Maps, Player and Settings each draw their own icon again.\n- Inventory tabs: Items, Titles, Crates, Credits and Rocket Pass now show a matching icon instead of a star, and Sync inventory shows the refresh arrows.\n- Toolbar: Save and the notification bell are back to the floppy disk and the bell.\n- The icon font that ships inside KingMod is now the genuine Lucide 1.78.0 face with its full 2,434-glyph map. The previous package carried a substitute font that only covered part of the set, which is why tabs rendered the same symbol.\n- A build-time check now fails the release if the icon map is empty, if the font is not the vendored Lucide face, or if any tab label has no icon, so this cannot ship broken again.\n\nThis update is required. Installed clients download it in the background, install after Rocket League is closed, and reopen on 2026.12.13.0001 by themselves.\n\nRestart KingMod after updating and open it before Rocket League so setup can finish.",
+    "version":  "2026.12.17.0001",
+    "notes":  "Rocket League 261208 support\n\nThis build updates KingMod for the current Rocket League update, build 261208.8323.537086 (PrimeUpdate61).\n\n- Game compatibility catalog now matches the 261208 stock packages, including all package fingerprints, bytecode hashes and guard references.\n- Regenerated the native menu and HUD patch deltas from the current RootMenu.as and HudScreen.as stock, so the KingMod menu, garage and HUD apply cleanly on the new game build.\n- Updated the PerCon loopback patch for the new ProjectX package.\n- Added a stale-catalog guard: an older remote compatibility list can no longer replace the catalog compiled into the client.\n- Retired the old start-screen patch so it no longer touches the new stock package.\n\nThis update is required. Installed clients download it in the background, install after Rocket League is closed, and reopen on 2026.12.17.0001 by themselves.\n\nRestart KingMod after updating and open it before Rocket League so setup can finish.",
     "required":  true,
-    "url":  "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-2026.12.13.0001.zip",
-    "sha256":  "07cd00beeac04ebb592cae2cc66aadbd937e4a83f597320a3ee1e3c8cd2e7ec2",
-    "bytes":  45466778,
-    "exe_sha256":  "5e6e18b023cda08d74ea2c23dcc50d4265cc35069e4587e54a1db7c75dfd897c",
-    "setup_url":  "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-Setup-2026.12.13.0001.exe",
+    "url":  "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-2026.12.17.0001.zip",
+    "sha256":  "d18a8c0c70cc05eecdf9112bffe2937edde1a1546807294816f600a591dd69bf",
+    "bytes":  44718902,
+    "exe_sha256":  "51e57fd68cb8114bc36af0aa5b064d13231f3f277d85d3b5c513a11405ddc69b",
+    "setup_url":  "https://raw.githubusercontent.com/prazzly/RL-daterbase/main/releases/KingMod-Setup-2026.12.17.0001.exe",
     "setup_sha256":  "ec3211e5ddfe18477872d0e90e2f605141686baa270579ed593a5a9d4979122b",
     "setup_bytes":  433664
 }
